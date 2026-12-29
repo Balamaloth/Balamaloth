@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 180" width="440" height="180"><style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#F4F8FF}.m{fill:#A9BCD6}
+.in{animation:in .8s ease-out both}@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.flow{stroke-dasharray:6 10;animation:flow 1s linear infinite}@keyframes flow{to{stroke-dashoffset:-16}}
+.glow{animation:glow 3s ease-in-out infinite}@keyframes glow{50%{stroke-opacity:.25}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}</style><rect width="440" height="180" rx="16" fill="#0B1E33"/><rect class="glow" x="2" y="2" width="436" height="176" rx="14" fill="none" stroke="#FFC45C" stroke-width="3"/><g class="in"><text x="24" y="44" font-size="22" font-weight='700'>JestaClick</text><text x="24" y="80" font-size="15" class='m'>A personal multimedia experience with</text><text x="24" y="103" font-size="15" class='m'>photos, videos and interactive features.</text><text x="24" y="150" font-size="14" >Angular, TypeScript, HTML, CSS</text></g><path class="flow" d="M24 120H416" stroke="#FFC45C" stroke-width="3"/></svg>
